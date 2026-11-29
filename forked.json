@@ -89,5 +89,12 @@
     "stars": 243,
     "topic": "observability",
     "fork_url": "https://github.com/Bilalkhanten/cx-cli"
+  },
+  {
+    "date": "2026-11-29",
+    "repo": "arc53/DocsGPT",
+    "stars": 18391,
+    "topic": "machine-learning",
+    "fork_url": "https://github.com/Bilalkhanten/DocsGPT"
   }
 ]
