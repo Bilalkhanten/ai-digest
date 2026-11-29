@@ -48,6 +48,22 @@ class ReadmeLinksTests(unittest.TestCase):
             self.assertTrue((ROOT / target).exists(), f"README links to missing {target}")
 
 
+class WorkflowPinningTests(unittest.TestCase):
+    def test_every_action_in_every_workflow_is_pinned_to_a_commit_sha(self):
+        for wf in sorted((ROOT / ".github" / "workflows").glob("*.yml")):
+            for use in re.findall(r"^\s*(?:-\s+)?uses:\s*(\S+)", wf.read_text(), re.M):
+                if use.startswith("./"):
+                    continue
+                self.assertRegex(use, r"@[0-9a-f]{40}$", f"{wf.name}: {use} is not pinned to a commit SHA")
+
+    def test_the_site_deployment_is_retried_once(self):
+        text = (ROOT / ".github" / "workflows" / "daily-fork.yml").read_text()
+        self.assertEqual(text.count("uses: actions/deploy-pages@"), 2)       # first try and the retry
+        self.assertIn("id: deploy_retry", text)
+        self.assertIn("steps.deploy.outcome == 'failure'", text)
+        self.assertIn("steps.deploy.outputs.page_url || steps.deploy_retry.outputs.page_url", text)
+
+
 class PublishWorkflowTests(unittest.TestCase):
     def test_publish_workflow_attests_what_it_publishes(self):
         text = (ROOT / ".github" / "workflows" / "copilot-publish.yml").read_text()

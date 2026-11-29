@@ -122,4 +122,5 @@ change is a commit, so the history is the audit log and a same-day rerun is a no
 | Issue "Daily pipeline run failed" | expired or revoked token, GitHub outage, or a failing test | open the linked run; regenerate `FORK_PAT` if it is a 401 |
 | Issue "FORK_PAT token needs attention" | token expiring within 14 days, or has extra scopes | regenerate with `public_repo` only and update the secret |
 | Issue "Pipeline output is overdue" | the schedule was skipped and the repair did not help, or the run keeps failing | check the Actions tab; run "Daily pipeline run" manually |
+| "Publish site" job red, but the report was committed | GitHub occasionally fails to find the Pages artifact it was just given ("Fetching artifact metadata failed"); the job retries once automatically | re-run the failed job, or wait: the next run republishes the whole site. No data is lost |
 | No notification | notifications off for the app | Settings > Notifications, enable mentions |
