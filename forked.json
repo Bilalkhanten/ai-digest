@@ -96,5 +96,12 @@
     "stars": 18391,
     "topic": "machine-learning",
     "fork_url": "https://github.com/Bilalkhanten/DocsGPT"
+  },
+  {
+    "date": "2026-11-30",
+    "repo": "apache/skywalking",
+    "stars": 25037,
+    "topic": "prometheus",
+    "fork_url": "https://github.com/Bilalkhanten/skywalking"
   }
 ]
