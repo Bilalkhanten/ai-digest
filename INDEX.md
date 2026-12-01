@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-01 | [wjsall/teslamate-chinese-dashboards](https://github.com/Bilalkhanten/teslamate-chinese-dashboards) | 226 | grafana | yes | [digest](digest/2026-12-01.md) |
 | 2026-11-30 | [apache/skywalking](https://github.com/Bilalkhanten/skywalking) | 25,037 | prometheus | yes | [digest](digest/2026-11-30.md) |
 | 2026-11-29 | [arc53/DocsGPT](https://github.com/Bilalkhanten/DocsGPT) | 18,391 | machine-learning | yes | [digest](digest/2026-11-29.md) |
 | 2026-11-28 | [coralogix/cx-cli](https://github.com/Bilalkhanten/cx-cli) | 243 | observability | yes | [digest](digest/2026-11-28.md) |

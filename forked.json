@@ -103,5 +103,12 @@
     "stars": 25037,
     "topic": "prometheus",
     "fork_url": "https://github.com/Bilalkhanten/skywalking"
+  },
+  {
+    "date": "2026-12-01",
+    "repo": "wjsall/teslamate-chinese-dashboards",
+    "stars": 226,
+    "topic": "grafana",
+    "fork_url": "https://github.com/Bilalkhanten/teslamate-chinese-dashboards"
   }
 ]
