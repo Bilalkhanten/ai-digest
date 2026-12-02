@@ -110,5 +110,12 @@
     "stars": 226,
     "topic": "grafana",
     "fork_url": "https://github.com/Bilalkhanten/teslamate-chinese-dashboards"
+  },
+  {
+    "date": "2026-12-02",
+    "repo": "IBM/mcp-context-forge",
+    "stars": 4928,
+    "topic": "generative-ai",
+    "fork_url": "https://github.com/Bilalkhanten/mcp-context-forge"
   }
 ]
