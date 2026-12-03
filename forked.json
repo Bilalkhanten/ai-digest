@@ -117,5 +117,12 @@
     "stars": 4928,
     "topic": "generative-ai",
     "fork_url": "https://github.com/Bilalkhanten/mcp-context-forge"
+  },
+  {
+    "date": "2026-12-03",
+    "repo": "traceloop/openllmetry",
+    "stars": 7564,
+    "topic": "opentelemetry",
+    "fork_url": "https://github.com/Bilalkhanten/openllmetry"
   }
 ]

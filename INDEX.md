@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-03 | [traceloop/openllmetry](https://github.com/Bilalkhanten/openllmetry) | 7,564 | opentelemetry | yes | [digest](digest/2026-12-03.md) |
 | 2026-12-02 | [IBM/mcp-context-forge](https://github.com/Bilalkhanten/mcp-context-forge) | 4,928 | generative-ai | yes | [digest](digest/2026-12-02.md) |
 | 2026-12-01 | [wjsall/teslamate-chinese-dashboards](https://github.com/Bilalkhanten/teslamate-chinese-dashboards) | 226 | grafana | yes | [digest](digest/2026-12-01.md) |
 | 2026-11-30 | [apache/skywalking](https://github.com/Bilalkhanten/skywalking) | 25,037 | prometheus | yes | [digest](digest/2026-11-30.md) |
