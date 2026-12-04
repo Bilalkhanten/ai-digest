@@ -124,5 +124,12 @@
     "stars": 7564,
     "topic": "opentelemetry",
     "fork_url": "https://github.com/Bilalkhanten/openllmetry"
+  },
+  {
+    "date": "2026-12-04",
+    "repo": "bpg/terraform-provider-proxmox",
+    "stars": 2340,
+    "topic": "terraform",
+    "fork_url": "https://github.com/Bilalkhanten/terraform-provider-proxmox"
   }
 ]
