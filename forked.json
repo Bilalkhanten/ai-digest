@@ -131,5 +131,12 @@
     "stars": 2340,
     "topic": "terraform",
     "fork_url": "https://github.com/Bilalkhanten/terraform-provider-proxmox"
+  },
+  {
+    "date": "2026-12-05",
+    "repo": "triton-inference-server/server",
+    "stars": 11182,
+    "topic": "deep-learning",
+    "fork_url": "https://github.com/Bilalkhanten/server"
   }
 ]
