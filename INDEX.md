@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-06 | [aminueza/terraform-provider-minio](https://github.com/Bilalkhanten/terraform-provider-minio) | 346 | infrastructure-as-code | yes | [digest](digest/2026-12-06.md) |
 | 2026-12-05 | [triton-inference-server/server](https://github.com/Bilalkhanten/server) | 11,182 | deep-learning | yes | [digest](digest/2026-12-05.md) |
 | 2026-12-04 | [bpg/terraform-provider-proxmox](https://github.com/Bilalkhanten/terraform-provider-proxmox) | 2,340 | terraform | yes | [digest](digest/2026-12-04.md) |
 | 2026-12-03 | [traceloop/openllmetry](https://github.com/Bilalkhanten/openllmetry) | 7,564 | opentelemetry | yes | [digest](digest/2026-12-03.md) |

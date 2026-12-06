@@ -138,5 +138,12 @@
     "stars": 11182,
     "topic": "deep-learning",
     "fork_url": "https://github.com/Bilalkhanten/server"
+  },
+  {
+    "date": "2026-12-06",
+    "repo": "aminueza/terraform-provider-minio",
+    "stars": 346,
+    "topic": "infrastructure-as-code",
+    "fork_url": "https://github.com/Bilalkhanten/terraform-provider-minio"
   }
 ]
