@@ -145,5 +145,12 @@
     "stars": 346,
     "topic": "infrastructure-as-code",
     "fork_url": "https://github.com/Bilalkhanten/terraform-provider-minio"
+  },
+  {
+    "date": "2026-12-07",
+    "repo": "dag-andersen/argocd-diff-preview",
+    "stars": 782,
+    "topic": "gitops",
+    "fork_url": "https://github.com/Bilalkhanten/argocd-diff-preview"
   }
 ]
