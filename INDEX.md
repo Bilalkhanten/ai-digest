@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-08 | [AtomicBot-ai/Atomic-Chat](https://github.com/Bilalkhanten/Atomic-Chat) | 2,356 | mcp | yes | [digest](digest/2026-12-08.md) |
 | 2026-12-07 | [dag-andersen/argocd-diff-preview](https://github.com/Bilalkhanten/argocd-diff-preview) | 782 | gitops | yes | [digest](digest/2026-12-07.md) |
 | 2026-12-06 | [aminueza/terraform-provider-minio](https://github.com/Bilalkhanten/terraform-provider-minio) | 346 | infrastructure-as-code | yes | [digest](digest/2026-12-06.md) |
 | 2026-12-05 | [triton-inference-server/server](https://github.com/Bilalkhanten/server) | 11,182 | deep-learning | yes | [digest](digest/2026-12-05.md) |

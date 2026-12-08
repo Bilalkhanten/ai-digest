@@ -152,5 +152,12 @@
     "stars": 782,
     "topic": "gitops",
     "fork_url": "https://github.com/Bilalkhanten/argocd-diff-preview"
+  },
+  {
+    "date": "2026-12-08",
+    "repo": "AtomicBot-ai/Atomic-Chat",
+    "stars": 2356,
+    "topic": "mcp",
+    "fork_url": "https://github.com/Bilalkhanten/Atomic-Chat"
   }
 ]
