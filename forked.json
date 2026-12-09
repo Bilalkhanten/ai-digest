@@ -159,5 +159,12 @@
     "stars": 2356,
     "topic": "mcp",
     "fork_url": "https://github.com/Bilalkhanten/Atomic-Chat"
+  },
+  {
+    "date": "2026-12-09",
+    "repo": "goharbor/harbor",
+    "stars": 30027,
+    "topic": "helm",
+    "fork_url": "https://github.com/Bilalkhanten/harbor"
   }
 ]
