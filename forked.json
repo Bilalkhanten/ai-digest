@@ -166,5 +166,12 @@
     "stars": 30027,
     "topic": "helm",
     "fork_url": "https://github.com/Bilalkhanten/harbor"
+  },
+  {
+    "date": "2026-12-10",
+    "repo": "neuml/txtai",
+    "stars": 13823,
+    "topic": "nlp",
+    "fork_url": "https://github.com/Bilalkhanten/txtai"
   }
 ]

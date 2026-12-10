@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-10 | [neuml/txtai](https://github.com/Bilalkhanten/txtai) | 13,823 | nlp | yes | [digest](digest/2026-12-10.md) |
 | 2026-12-09 | [goharbor/harbor](https://github.com/Bilalkhanten/harbor) | 30,027 | helm | yes | [digest](digest/2026-12-09.md) |
 | 2026-12-08 | [AtomicBot-ai/Atomic-Chat](https://github.com/Bilalkhanten/Atomic-Chat) | 2,356 | mcp | yes | [digest](digest/2026-12-08.md) |
 | 2026-12-07 | [dag-andersen/argocd-diff-preview](https://github.com/Bilalkhanten/argocd-diff-preview) | 782 | gitops | yes | [digest](digest/2026-12-07.md) |
