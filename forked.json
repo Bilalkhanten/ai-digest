@@ -173,5 +173,12 @@
     "stars": 13823,
     "topic": "nlp",
     "fork_url": "https://github.com/Bilalkhanten/txtai"
+  },
+  {
+    "date": "2026-12-11",
+    "repo": "nats-io/nats.go",
+    "stars": 6829,
+    "topic": "cloud-native",
+    "fork_url": "https://github.com/Bilalkhanten/nats.go"
   }
 ]
