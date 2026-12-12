@@ -180,5 +180,12 @@
     "stars": 6829,
     "topic": "cloud-native",
     "fork_url": "https://github.com/Bilalkhanten/nats.go"
+  },
+  {
+    "date": "2026-12-12",
+    "repo": "alienplatform/alien",
+    "stars": 258,
+    "topic": "platform-engineering",
+    "fork_url": "https://github.com/Bilalkhanten/alien"
   }
 ]

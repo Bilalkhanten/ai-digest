@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-12 | [alienplatform/alien](https://github.com/Bilalkhanten/alien) | 258 | platform-engineering | yes | [digest](digest/2026-12-12.md) |
 | 2026-12-11 | [nats-io/nats.go](https://github.com/Bilalkhanten/nats.go) | 6,829 | cloud-native | yes | [digest](digest/2026-12-11.md) |
 | 2026-12-10 | [neuml/txtai](https://github.com/Bilalkhanten/txtai) | 13,823 | nlp | yes | [digest](digest/2026-12-10.md) |
 | 2026-12-09 | [goharbor/harbor](https://github.com/Bilalkhanten/harbor) | 30,027 | helm | yes | [digest](digest/2026-12-09.md) |
