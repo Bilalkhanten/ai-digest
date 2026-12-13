@@ -187,5 +187,12 @@
     "stars": 258,
     "topic": "platform-engineering",
     "fork_url": "https://github.com/Bilalkhanten/alien"
+  },
+  {
+    "date": "2026-12-13",
+    "repo": "rsasaki0109/visloc-rs",
+    "stars": 444,
+    "topic": "computer-vision",
+    "fork_url": "https://github.com/Bilalkhanten/visloc-rs"
   }
 ]
