@@ -194,5 +194,12 @@
     "stars": 444,
     "topic": "computer-vision",
     "fork_url": "https://github.com/Bilalkhanten/visloc-rs"
+  },
+  {
+    "date": "2026-12-14",
+    "repo": "harness/harness",
+    "stars": 39090,
+    "topic": "ci-cd",
+    "fork_url": "https://github.com/Bilalkhanten/harness"
   }
 ]
