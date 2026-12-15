@@ -201,5 +201,12 @@
     "stars": 39090,
     "topic": "ci-cd",
     "fork_url": "https://github.com/Bilalkhanten/harness"
+  },
+  {
+    "date": "2026-12-15",
+    "repo": "ChristianLempa/boilerplates-library",
+    "stars": 202,
+    "topic": "ansible",
+    "fork_url": "https://github.com/Bilalkhanten/boilerplates-library"
   }
 ]
