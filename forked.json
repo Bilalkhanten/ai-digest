@@ -208,5 +208,12 @@
     "stars": 202,
     "topic": "ansible",
     "fork_url": "https://github.com/Bilalkhanten/boilerplates-library"
+  },
+  {
+    "date": "2026-12-16",
+    "repo": "awslabs/generative-ai-cdk-constructs",
+    "stars": 543,
+    "topic": "langchain",
+    "fork_url": "https://github.com/Bilalkhanten/generative-ai-cdk-constructs"
   }
 ]
