@@ -215,5 +215,12 @@
     "stars": 543,
     "topic": "langchain",
     "fork_url": "https://github.com/Bilalkhanten/generative-ai-cdk-constructs"
+  },
+  {
+    "date": "2026-12-17",
+    "repo": "istio/istio",
+    "stars": 38598,
+    "topic": "service-mesh",
+    "fork_url": "https://github.com/Bilalkhanten/istio"
   }
 ]
