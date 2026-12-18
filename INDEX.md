@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-18 | [AppliedIR/Valhuntir](https://github.com/Bilalkhanten/Valhuntir) | 166 | incident-response | yes | [digest](digest/2026-12-18.md) |
 | 2026-12-17 | [istio/istio](https://github.com/Bilalkhanten/istio) | 38,598 | service-mesh | yes | [digest](digest/2026-12-17.md) |
 | 2026-12-16 | [awslabs/generative-ai-cdk-constructs](https://github.com/Bilalkhanten/generative-ai-cdk-constructs) | 543 | langchain | yes | [digest](digest/2026-12-16.md) |
 | 2026-12-15 | [ChristianLempa/boilerplates-library](https://github.com/Bilalkhanten/boilerplates-library) | 202 | ansible | yes | [digest](digest/2026-12-15.md) |

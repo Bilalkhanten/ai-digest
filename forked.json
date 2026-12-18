@@ -222,5 +222,12 @@
     "stars": 38598,
     "topic": "service-mesh",
     "fork_url": "https://github.com/Bilalkhanten/istio"
+  },
+  {
+    "date": "2026-12-18",
+    "repo": "AppliedIR/Valhuntir",
+    "stars": 166,
+    "topic": "incident-response",
+    "fork_url": "https://github.com/Bilalkhanten/Valhuntir"
   }
 ]
