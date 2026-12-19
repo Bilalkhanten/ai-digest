@@ -229,5 +229,12 @@
     "stars": 166,
     "topic": "incident-response",
     "fork_url": "https://github.com/Bilalkhanten/Valhuntir"
+  },
+  {
+    "date": "2026-12-19",
+    "repo": "mosaico-labs/mosaico",
+    "stars": 1224,
+    "topic": "robotics",
+    "fork_url": "https://github.com/Bilalkhanten/mosaico"
   }
 ]
