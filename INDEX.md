@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-20 | [grafana/loki](https://github.com/Bilalkhanten/loki) | 29,625 | logging | yes | [digest](digest/2026-12-20.md) |
 | 2026-12-19 | [mosaico-labs/mosaico](https://github.com/Bilalkhanten/mosaico) | 1,224 | robotics | yes | [digest](digest/2026-12-19.md) |
 | 2026-12-18 | [AppliedIR/Valhuntir](https://github.com/Bilalkhanten/Valhuntir) | 166 | incident-response | yes | [digest](digest/2026-12-18.md) |
 | 2026-12-17 | [istio/istio](https://github.com/Bilalkhanten/istio) | 38,598 | service-mesh | yes | [digest](digest/2026-12-17.md) |

@@ -236,5 +236,12 @@
     "stars": 1224,
     "topic": "robotics",
     "fork_url": "https://github.com/Bilalkhanten/mosaico"
+  },
+  {
+    "date": "2026-12-20",
+    "repo": "grafana/loki",
+    "stars": 29625,
+    "topic": "logging",
+    "fork_url": "https://github.com/Bilalkhanten/loki"
   }
 ]
