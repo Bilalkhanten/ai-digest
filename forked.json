@@ -250,5 +250,12 @@
     "stars": 46866,
     "topic": "data-science",
     "fork_url": "https://github.com/Bilalkhanten/streamlit"
+  },
+  {
+    "date": "2026-12-22",
+    "repo": "bojieli/tunless",
+    "stars": 125,
+    "topic": "ebpf",
+    "fork_url": "https://github.com/Bilalkhanten/tunless"
   }
 ]

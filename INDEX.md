@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-22 | [bojieli/tunless](https://github.com/Bilalkhanten/tunless) | 125 | ebpf | yes | [digest](digest/2026-12-22.md) |
 | 2026-12-21 | [streamlit/streamlit](https://github.com/Bilalkhanten/streamlit) | 46,866 | data-science | yes | [digest](digest/2026-12-21.md) |
 | 2026-12-20 | [grafana/loki](https://github.com/Bilalkhanten/loki) | 29,625 | logging | yes | [digest](digest/2026-12-20.md) |
 | 2026-12-19 | [mosaico-labs/mosaico](https://github.com/Bilalkhanten/mosaico) | 1,224 | robotics | yes | [digest](digest/2026-12-19.md) |
