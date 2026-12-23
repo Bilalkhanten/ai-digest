@@ -257,5 +257,12 @@
     "stars": 125,
     "topic": "ebpf",
     "fork_url": "https://github.com/Bilalkhanten/tunless"
+  },
+  {
+    "date": "2026-12-23",
+    "repo": "containerd/containerd",
+    "stars": 21652,
+    "topic": "containers",
+    "fork_url": "https://github.com/Bilalkhanten/containerd"
   }
 ]
