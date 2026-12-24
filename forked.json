@@ -264,5 +264,12 @@
     "stars": 21652,
     "topic": "containers",
     "fork_url": "https://github.com/Bilalkhanten/containerd"
+  },
+  {
+    "date": "2026-12-24",
+    "repo": "JuliaHealth/KomaMRI.jl",
+    "stars": 234,
+    "topic": "diffusion",
+    "fork_url": "https://github.com/Bilalkhanten/KomaMRI.jl"
   }
 ]

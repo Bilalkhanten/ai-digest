@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-24 | [JuliaHealth/KomaMRI.jl](https://github.com/Bilalkhanten/KomaMRI.jl) | 234 | diffusion | yes | [digest](digest/2026-12-24.md) |
 | 2026-12-23 | [containerd/containerd](https://github.com/Bilalkhanten/containerd) | 21,652 | containers | yes | [digest](digest/2026-12-23.md) |
 | 2026-12-22 | [bojieli/tunless](https://github.com/Bilalkhanten/tunless) | 125 | ebpf | yes | [digest](digest/2026-12-22.md) |
 | 2026-12-21 | [streamlit/streamlit](https://github.com/Bilalkhanten/streamlit) | 46,866 | data-science | yes | [digest](digest/2026-12-21.md) |
