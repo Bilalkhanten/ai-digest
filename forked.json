@@ -271,5 +271,12 @@
     "stars": 234,
     "topic": "diffusion",
     "fork_url": "https://github.com/Bilalkhanten/KomaMRI.jl"
+  },
+  {
+    "date": "2026-12-25",
+    "repo": "nklmilojevic/sofka",
+    "stars": 2087,
+    "topic": "argocd",
+    "fork_url": "https://github.com/Bilalkhanten/sofka"
   }
 ]
