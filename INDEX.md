@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-26 | [meshery/meshery](https://github.com/Bilalkhanten/meshery) | 12,694 | kubernetes | yes | [digest](digest/2026-12-26.md) |
 | 2026-12-25 | [nklmilojevic/sofka](https://github.com/Bilalkhanten/sofka) | 2,087 | argocd | yes | [digest](digest/2026-12-25.md) |
 | 2026-12-24 | [JuliaHealth/KomaMRI.jl](https://github.com/Bilalkhanten/KomaMRI.jl) | 234 | diffusion | yes | [digest](digest/2026-12-24.md) |
 | 2026-12-23 | [containerd/containerd](https://github.com/Bilalkhanten/containerd) | 21,652 | containers | yes | [digest](digest/2026-12-23.md) |

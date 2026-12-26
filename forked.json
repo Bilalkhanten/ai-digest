@@ -278,5 +278,12 @@
     "stars": 2087,
     "topic": "argocd",
     "fork_url": "https://github.com/Bilalkhanten/sofka"
+  },
+  {
+    "date": "2026-12-26",
+    "repo": "meshery/meshery",
+    "stars": 12694,
+    "topic": "kubernetes",
+    "fork_url": "https://github.com/Bilalkhanten/meshery"
   }
 ]
