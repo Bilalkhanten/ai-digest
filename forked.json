@@ -285,5 +285,12 @@
     "stars": 12694,
     "topic": "kubernetes",
     "fork_url": "https://github.com/Bilalkhanten/meshery"
+  },
+  {
+    "date": "2026-12-27",
+    "repo": "can1357/oh-my-pi",
+    "stars": 42069,
+    "topic": "llm",
+    "fork_url": "https://github.com/Bilalkhanten/oh-my-pi"
   }
 ]
