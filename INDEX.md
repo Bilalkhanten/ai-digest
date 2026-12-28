@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2026-12-28 | [netdata/netdata](https://github.com/Bilalkhanten/netdata) | 82,074 | devops | yes | [digest](digest/2026-12-28.md) |
 | 2026-12-27 | [can1357/oh-my-pi](https://github.com/Bilalkhanten/oh-my-pi) | 42,069 | llm | yes | [digest](digest/2026-12-27.md) |
 | 2026-12-26 | [meshery/meshery](https://github.com/Bilalkhanten/meshery) | 12,694 | kubernetes | yes | [digest](digest/2026-12-26.md) |
 | 2026-12-25 | [nklmilojevic/sofka](https://github.com/Bilalkhanten/sofka) | 2,087 | argocd | yes | [digest](digest/2026-12-25.md) |

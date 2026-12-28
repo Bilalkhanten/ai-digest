@@ -292,5 +292,12 @@
     "stars": 42069,
     "topic": "llm",
     "fork_url": "https://github.com/Bilalkhanten/oh-my-pi"
+  },
+  {
+    "date": "2026-12-28",
+    "repo": "netdata/netdata",
+    "stars": 82074,
+    "topic": "devops",
+    "fork_url": "https://github.com/Bilalkhanten/netdata"
   }
 ]
