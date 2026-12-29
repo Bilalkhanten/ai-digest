@@ -299,5 +299,12 @@
     "stars": 82074,
     "topic": "devops",
     "fork_url": "https://github.com/Bilalkhanten/netdata"
+  },
+  {
+    "date": "2026-12-29",
+    "repo": "rcourtman/Pulse",
+    "stars": 7413,
+    "topic": "docker",
+    "fork_url": "https://github.com/Bilalkhanten/Pulse"
   }
 ]
