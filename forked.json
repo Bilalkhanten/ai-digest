@@ -306,5 +306,12 @@
     "stars": 7413,
     "topic": "docker",
     "fork_url": "https://github.com/Bilalkhanten/Pulse"
+  },
+  {
+    "date": "2026-12-30",
+    "repo": "NousResearch/hermes-agent",
+    "stars": 277512,
+    "topic": "ai-agents",
+    "fork_url": "https://github.com/Bilalkhanten/hermes-agent"
   }
 ]
