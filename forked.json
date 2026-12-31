@@ -313,5 +313,12 @@
     "stars": 277512,
     "topic": "ai-agents",
     "fork_url": "https://github.com/Bilalkhanten/hermes-agent"
+  },
+  {
+    "date": "2026-12-31",
+    "repo": "VersusControl/versus-incident",
+    "stars": 993,
+    "topic": "sre",
+    "fork_url": "https://github.com/Bilalkhanten/versus-incident"
   }
 ]
