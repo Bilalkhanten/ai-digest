@@ -320,5 +320,12 @@
     "stars": 993,
     "topic": "sre",
     "fork_url": "https://github.com/Bilalkhanten/versus-incident"
+  },
+  {
+    "date": "2027-01-01",
+    "repo": "prime-radiant-inc/evener",
+    "stars": 257,
+    "topic": "llm",
+    "fork_url": "https://github.com/Bilalkhanten/evener"
   }
 ]
