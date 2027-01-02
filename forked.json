@@ -327,5 +327,12 @@
     "stars": 257,
     "topic": "llm",
     "fork_url": "https://github.com/Bilalkhanten/evener"
+  },
+  {
+    "date": "2027-01-02",
+    "repo": "Dokploy/dokploy",
+    "stars": 39367,
+    "topic": "devops",
+    "fork_url": "https://github.com/Bilalkhanten/dokploy"
   }
 ]

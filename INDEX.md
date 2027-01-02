@@ -4,6 +4,7 @@ Every project the pipeline has processed, newest first (AI, DevOps, Kubernetes, 
 
 | Date | Repo | Stars | Topic | Forked | Notes |
 |---|---|---|---|---|---|
+| 2027-01-02 | [Dokploy/dokploy](https://github.com/Bilalkhanten/dokploy) | 39,367 | devops | yes | [digest](digest/2027-01-02.md) |
 | 2027-01-01 | [prime-radiant-inc/evener](https://github.com/Bilalkhanten/evener) | 257 | llm | yes | [digest](digest/2027-01-01.md) |
 | 2026-12-31 | [VersusControl/versus-incident](https://github.com/Bilalkhanten/versus-incident) | 993 | sre | yes | [digest](digest/2026-12-31.md) |
 | 2026-12-30 | [NousResearch/hermes-agent](https://github.com/Bilalkhanten/hermes-agent) | 277,512 | ai-agents | yes | [digest](digest/2026-12-30.md) |
